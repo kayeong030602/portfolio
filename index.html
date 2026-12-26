@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LEVEL 0 ARCHIVE, 송가영</title>
+<meta name="description" content="영상을 찍고, 게임을 만들고, 노래합니다. 송가영(SONG KAYEONG)의 작업 보관소입니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LEVEL 0 ARCHIVE">
+<meta property="og:description" content="송가영(SONG KAYEONG)의 작업 보관소. 영상, 게임, 음악, 글.">
+<script>try { if (localStorage.portfolioLang === 'en') document.documentElement.lang = 'en' } catch {}</script>
+<meta name="theme-color" content="#86cdb6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2386cdb6'/%3E%3Crect x='11' y='7' width='10' height='18' rx='5' fill='none' stroke='%231b2826' stroke-width='4.5'/%3E%3C/svg%3E">
+<noscript><style>html [hidden]{display:block!important}h1.sr{clip-path:none;width:auto;height:auto;padding:20px;position:static}.room,.map{position:static!important}.scene,.caption,.home,.tools{display:none!important}</style></noscript>
+  <script type="module" crossorigin src="./assets/index-D34b242q.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DeB0qzVU.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 5.5 19.5 12 13 18.5" fill="none" stroke="currentColor" stroke-width="2.4"/></symbol>
+  <symbol id="tri" viewBox="0 0 24 24"><path d="M7 4.5v15L20 12z" fill="currentColor"/></symbol>
+</svg>
+
+<a class="home" href="#/" id="home"><b><span lang="ko">송가영</span><span lang="en">SONG KAYEONG</span></b><span>LEVEL 0 ARCHIVE</span></a>
+<a class="home out" href="#/"><svg class="ic back"><use href="#arrow"/></svg><span lang="ko">복도로 나가기</span><span lang="en">Corridor</span></a>
+<div class="tools">
+  <button type="button" id="map-btn" aria-expanded="false" aria-controls="map">
+    <span class="when-closed"><span lang="ko">안내도</span><span lang="en">Map</span></span>
+    <span class="when-open"><span lang="ko">닫기</span><span lang="en">Close</span></span>
+  </button>
+  <button type="button" id="lang-btn"><span lang="ko">EN</span><span lang="en">한국어</span></button>
+</div>
+
+<main id="hall">
+  <h1 class="sr">LEVEL 0 ARCHIVE, 송가영 SONG KAYEONG</h1>
+  <div class="scene" id="scene"><div class="world" id="world">
+    <div class="half" id="half-l"><p class="sign" aria-hidden="true">LEVEL 0</p><p><span lang="ko">송가영의 작업 보관소</span><span lang="en">The archive of SONG&nbsp;KAYEONG</span></p></div>
+    <div class="half" id="half-r"><p class="sign" aria-hidden="true">ARCHIVE</p><p><span lang="ko">영상을 찍고, 게임을 만들고, 노래합니다.</span><span lang="en">I shoot films, build games and sing.</span></p></div>
+  </div></div>
+  <p class="caption" id="hint"><span lang="ko">아래로 스크롤하면 안으로 걸어 들어갑니다</span><span lang="en">Scroll down to walk in</span></p>
+  <div class="look" id="look">
+    <button type="button" id="turn-l"><svg class="ic back"><use href="#arrow"/></svg><span class="sr"><span lang="ko">왼쪽 보기</span><span lang="en">Look left</span></span></button>
+    <p id="hint-room"><span lang="ko">끌어서 둘러보고, 눌러서 다가갑니다</span><span lang="en">Drag to look around, click to step closer</span></p>
+    <button type="button" id="step-back"><span lang="ko">물러나기</span><span lang="en">Step back</span></button>
+    <button type="button" id="turn-r"><svg class="ic"><use href="#arrow"/></svg><span class="sr"><span lang="ko">오른쪽 보기</span><span lang="en">Look right</span></span></button>
+  </div>
+  <a class="caption" id="caption" href="#/film" tabindex="-1" aria-hidden="true"></a>
+  <div class="walk" id="walk"></div>
+</main>
+
+<!-- 안내도. 복도의 문도 이 목록을 읽어서 만든다(방 이름은 여기서만 고치면 된다). 건물 모형은 src/map.js가 세운다. -->
+<nav class="map" id="map" aria-labelledby="map-title" hidden>
+  <div class="map-in">
+    <div class="plan">
+      <h2 id="map-title"><b>LEVEL 0</b><small><span lang="ko">안내도</span><span lang="en">Floor guide</span></small></h2>
+      <div class="rooms">
+        <a class="r film" href="#/film" data-side="-1"><span class="tag"><i>01</i><b><span lang="ko">영상</span><span lang="en">Film</span></b><small><span lang="ko">단편 「congratulations!」</span><span lang="en">Short film, congratulations!</span></small></span></a>
+        <a class="r game" href="#/game" data-side="1"><span class="tag"><i>02</i><b><span lang="ko">게임</span><span lang="en">Game</span></b><small><span lang="ko">웹 방탈출 게임</span><span lang="en">Web escape game</span></small></span></a>
+        <a class="r music" href="#/music" data-side="-1"><span class="tag"><i>03</i><b><span lang="ko">음악</span><span lang="en">Music</span></b><small><span lang="ko">커버, 보컬 믹싱</span><span lang="en">Covers, vocal mixing</span></small></span></a>
+        <a class="r about" href="#/about" data-side="1"><span class="tag"><i>04</i><b><span lang="ko">소개</span><span lang="en">About</span></b><small><span lang="ko">이력, 자격증</span><span lang="en">Profile, certifications</span></small></span></a>
+        <a class="r archive" href="#/archive" data-side="-1"><span class="tag"><i>05</i><b><span lang="ko">글</span><span lang="en">Writing</span></b><small><span lang="ko">블로그, 카드뉴스</span><span lang="en">Blogs, carousel posts</span></small></span></a>
+        <a class="r contact" href="#/contact" data-side="0"><span class="tag"><i>06</i><b><span lang="ko">연락처</span><span lang="en">Contact</span></b><small><span lang="ko">이메일, SNS</span><span lang="en">Email, social</span></small></span></a>
+        <a class="r lobby" href="#/"><span class="tag"><b><span lang="ko">로비</span><span lang="en">Lobby</span></b><small><span lang="ko">처음으로</span><span lang="en">Start</span></small></span></a>
+      </div>
+      <p class="legend"><i class="dot" aria-hidden="true"></i><span lang="ko">현재 위치</span><span lang="en">You are here</span></p>
+    </div>
+  </div>
+</nav>
+
+<!-- 방. .panel 하나가 벽에 걸린 한 판이고, data-wall이 거는 벽이다(sign은 공중에 떠 있는 제목). 방 안에서는 끌어서 둘러보고, 판을 누르면 그 앞으로 다가간다. -->
+
+<!-- 01 영상 -->
+<section class="room film" id="film" aria-labelledby="film-t" hidden>
+  <div class="panel title" data-wall="sign">
+    <h2 id="film-t" tabindex="-1">congratulations!</h2>
+    <p class="lead"><span lang="ko">나에게 졸업은 미로이다.</span><span lang="en">To me, graduation is a maze.</span></p>
+  </div>
+  <div class="panel screen" data-wall="back" data-u="880">
+    <div class="player" data-yt="LHG-cI5Mp0Q"><button type="button"><img src="./assets/film-1-BeLJejbH.webp" alt=""><span class="play"><svg class="ic"><use href="#tri"/></svg></span><span class="sr"><span lang="ko">congratulations! 재생</span><span lang="en">Play congratulations!</span></span></button></div>
+  </div>
+  <div class="panel text" data-wall="right">
+    <dl>
+      <div><dt><span lang="ko">형식</span><span lang="en">Format</span></dt><dd><span lang="ko">단편 영상, 약 2분 (1인칭 파운드 푸티지, 4:3 VHS 질감)</span><span lang="en">Short film, about 2 min (first-person found footage, 4:3 VHS look)</span></dd></div>
+      <div><dt><span lang="ko">만든 사람</span><span lang="en">Made by</span></dt><dd><span lang="ko">송가영 (기획, 연출, 1인칭 촬영, 출연, 편집)</span><span lang="en">SONG KAYEONG (concept, direction, first-person camera, acting, editing)</span></dd></div>
+      <div><dt><span lang="ko">제작 방식</span><span lang="en">Process</span></dt><dd><span lang="ko">실사 촬영, 일부 장면 AI 합성</span><span lang="en">Live action, some shots composited with AI</span></dd></div>
+      <div><dt><span lang="ko">출품</span><span lang="en">Submitted to</span></dt><dd><span lang="ko">서울영상광고제 2026 Young Creative Awards</span><span lang="en">Seoul Video Advertising Festival 2026, Young Creative Awards</span></dd></div>
+      <div><dt><span lang="ko">소개된 곳</span><span lang="en">Featured on</span></dt><dd><span lang="ko">TVCF 학생작</span><span lang="en">TVCF, student works</span></dd></div>
+    </dl>
+    <p class="acts">
+      <a class="btn" href="https://youtu.be/LHG-cI5Mp0Q" target="_blank" rel="noopener"><span lang="ko">유튜브에서 보기</span><span lang="en">Watch on YouTube</span></a>
+      <a class="btn line" href="https://star.tvcf.co.kr/KAYE2578DNTUE" target="_blank" rel="noopener"><span lang="ko">TVCF 페이지</span><span lang="en">TVCF page</span></a>
+    </p>
+  </div>
+  <div class="panel stills" data-wall="left">
+    <span class="slab"><img src="./assets/film-2-DAEpEnl4.webp" alt="" loading="lazy" width="1280" height="960"></span>
+    <span class="slab"><img src="./assets/film-3-D9FLd96l.webp" alt="" loading="lazy" width="1280" height="960"></span>
+    <span class="slab"><img src="./assets/film-5-D-tXHipp.webp" alt="" loading="lazy" width="1280" height="960"></span>
+  </div>
+  <div class="panel leave" data-wall="front">
+    <a class="next game" href="#/game"><small><span lang="ko">다음 방</span><span lang="en">Next room</span></small><b><span lang="ko">게임</span><span lang="en">Game</span></b><svg class="ic"><use href="#arrow"/></svg></a>
+    <a class="exit" href="#/"><svg class="ic back"><use href="#arrow"/></svg><span lang="ko">복도로 나가기</span><span lang="en">Back to the corridor</span></a>
+  </div>
+</section>
+
+<!-- 02 게임 -->
+<section class="room game" id="game" aria-labelledby="game-t" hidden>
+  <div class="panel title" data-wall="sign">
+    <h2 id="game-t" tabindex="-1">congratulations! (escape)</h2>
+    <p class="lead"><span lang="ko">영상 속 공간에 직접 들어가 보는 1인칭 웹 방탈출 게임입니다.</span><span lang="en">A first-person web escape game that puts you inside the space from the film.</span></p>
+  </div>
+  <div class="panel arcade" data-wall="back">
+    <a class="shot slab" href="https://kayeong030602.github.io/congratulations-escape/" target="_blank" rel="noopener"><img src="./assets/game-1-CjxgsrZa.webp" alt="게임 첫 장면, 하얀 복도 끝의 주황색 벽" width="1280" height="960"></a>
+    <div>
+      <p class="big"><span lang="ko">PC와 모바일 브라우저에서 바로 플레이할 수 있습니다. 소리를 켜고 이어폰을 착용하시길 권합니다.</span><span lang="en">Plays right in the browser on PC and mobile. Sound on, headphones recommended.</span></p>
+      <p class="acts">
+        <a class="btn" href="https://kayeong030602.github.io/congratulations-escape/" target="_blank" rel="noopener"><span lang="ko">플레이하기</span><span lang="en">Play</span></a>
+        <a class="btn line" href="https://6rkdud2.itch.io/congratulations-escape" target="_blank" rel="noopener"><span lang="ko">itch.io 페이지</span><span lang="en">itch.io page</span></a>
+        <a class="btn line" href="https://amber-party-75b.notion.site/congratulations-Escape-Guide-424304e0ed4f806cbd2added786f9891" target="_blank" rel="noopener"><span lang="ko">공략 보기 (스포일러)</span><span lang="en">Walkthrough (spoilers)</span></a>
+      </p>
+    </div>
+  </div>
+  <div class="panel tape" data-wall="right">
+    <div class="slab"><div class="player" data-yt="BvC7DanDE9Q"><button type="button"><img src="./assets/game-4-CSKiKn6q.webp" alt="" loading="lazy"><span class="play"><svg class="ic"><use href="#tri"/></svg></span><span class="sr"><span lang="ko">게임 플레이 영상 재생</span><span lang="en">Play the gameplay video</span></span></button></div></div>
+    <dl>
+      <div><dt><span lang="ko">PC 조작</span><span lang="en">On PC</span></dt><dd><span lang="ko">WASD 걷기, Shift 뛰기, 마우스 둘러보기, 휠 줌, 클릭 조사, R 되감기, Esc 멈춤</span><span lang="en">WASD to walk, Shift to run, mouse to look, wheel to zoom, click to inspect, R to rewind, Esc to pause</span></dd></div>
+      <div><dt><span lang="ko">모바일 조작</span><span lang="en">On mobile</span></dt><dd><span lang="ko">화면 왼쪽을 드래그해 걷기, 오른쪽을 드래그해 둘러보기, 대상을 터치해 조사, 되감기 버튼 터치</span><span lang="en">Drag the left half to walk, the right half to look, tap to inspect, tap the rewind button to rewind</span></dd></div>
+      <div><dt><span lang="ko">제작 과정</span><span lang="en">How it was made</span></dt><dd><span lang="ko">코딩 경험 없이 Claude Code로 혼자 만들었습니다. 단계마다 먼저 계획을 세우고, 검토해 확정한 뒤 구현했습니다. (Three.js, Vite, TypeScript)</span><span lang="en">Made solo with Claude Code and no prior coding experience. I reviewed and approved a plan before building each stage. (Three.js, Vite, TypeScript)</span></dd></div>
+    </dl>
+  </div>
+  <div class="panel tvs" data-wall="left" data-stand="97">
+    <span class="slab"><img src="./assets/game-2-BMfvm7mO.webp" alt="" loading="lazy" width="1280" height="960"></span>
+    <span class="slab"><img src="./assets/game-3-DulQ4c3Y.webp" alt="" loading="lazy" width="1280" height="960"></span>
+    <span class="slab"><img src="./assets/game-4-CSKiKn6q.webp" alt="" loading="lazy" width="1280" height="960"></span>
+  </div>
+  <div class="panel leave" data-wall="front">
+    <a class="next music" href="#/music"><small><span lang="ko">다음 방</span><span lang="en">Next room</span></small><b><span lang="ko">음악</span><span lang="en">Music</span></b><svg class="ic"><use href="#arrow"/></svg></a>
+    <a class="exit" href="#/"><svg class="ic back"><use href="#arrow"/></svg><span lang="ko">복도로 나가기</span><span lang="en">Back to the corridor</span></a>
+  </div>
+</section>
+
+<!-- 03 음악. 커버를 바꾸려면 영상 ID(유튜브 주소 끝의 11글자)와 제목을 고친다. -->
+<section class="room music" id="music" aria-labelledby="music-t" hidden>
+  <div class="panel title" data-wall="sign">
+    <h2 id="music-t" tabindex="-1"><span lang="ko">음악</span><span lang="en">Music</span></h2>
+    <p class="lead"><span lang="ko">유튜브에서 커버 채널 KAYEONG을 운영합니다.</span><span lang="en">I run KAYEONG, a cover song channel on YouTube.</span></p>
+  </div>
+  <div class="panel covers" data-wall="back">
+    <figure><div class="slab"><div class="player" data-yt="uixS52s0L2Y"><button type="button"><img src="https://i.ytimg.com/vi/uixS52s0L2Y/maxresdefault.jpg" alt="" loading="lazy"><span class="play"><svg class="ic"><use href="#tri"/></svg></span><span class="sr"><span lang="ko">Te Quiero 커버 재생</span><span lang="en">Play Te Quiero cover</span></span></button></div></div>
+      <figcaption><b>Te Quiero</b> <span>KISS OF LIFE</span></figcaption></figure>
+    <figure><div class="slab"><div class="player" data-yt="yaokzNrDIEo"><button type="button"><img src="https://i.ytimg.com/vi/yaokzNrDIEo/maxresdefault.jpg" alt="" loading="lazy"><span class="play"><svg class="ic"><use href="#tri"/></svg></span><span class="sr"><span lang="ko">Gabriela 커버 재생</span><span lang="en">Play Gabriela cover</span></span></button></div></div>
+      <figcaption><b>Gabriela</b> <span>KATSEYE</span></figcaption></figure>
+    <figure><div class="slab"><div class="player" data-yt="TVX3MtbsT90"><button type="button"><img src="https://i.ytimg.com/vi/TVX3MtbsT90/maxresdefault.jpg" alt="" loading="lazy"><span class="play"><svg class="ic"><use href="#tri"/></svg></span><span class="sr"><span lang="ko">petal 커버 재생</span><span lang="en">Play petal cover</span></span></button></div></div>
+      <figcaption><b>petal</b> <span><span lang="ko">Ariana Grande, 아카펠라</span><span lang="en">Ariana Grande, a cappella</span></span></figcaption></figure>
+  </div>
+  <div class="panel text card-board" data-wall="right">
+    <dl>
+      <div><dt><span lang="ko">보컬 믹싱</span><span lang="en">Vocal mixing</span></dt><dd><span lang="ko">유료로 보컬 믹싱 의뢰를 받아 작업했습니다.</span><span lang="en">I have taken paid commissions to mix vocals for clients.</span></dd></div>
+      <div><dt><span lang="ko">가이드 녹음</span><span lang="en">Guide vocals</span></dt><dd><span lang="ko">커버를 듣고 연락해 온 분에게 유료 가이드 녹음을 의뢰받았습니다.</span><span lang="en">A client who heard my covers reached out to commission a paid guide vocal recording.</span></dd></div>
+    </dl>
+    <p class="acts"><a class="btn" href="https://www.youtube.com/@6rkdud2" target="_blank" rel="noopener"><span lang="ko">채널에서 더 듣기</span><span lang="en">More on the channel</span></a></p>
+  </div>
+  <div class="panel leave" data-wall="front">
+    <a class="next about" href="#/about"><small><span lang="ko">다음 방</span><span lang="en">Next room</span></small><b><span lang="ko">소개</span><span lang="en">About</span></b><svg class="ic"><use href="#arrow"/></svg></a>
+    <a class="exit" href="#/"><svg class="ic back"><use href="#arrow"/></svg><span lang="ko">복도로 나가기</span><span lang="en">Back to the corridor</span></a>
+  </div>
+</section>
+
+<!-- 04 소개 -->
+<section class="room about" id="about" aria-labelledby="about-t" hidden>
+  <div class="panel title" data-wall="sign">
+    <h2 id="about-t" tabindex="-1"><span lang="ko">소개</span><span lang="en">About</span></h2>
+    <p class="lead"><span lang="ko">송가영입니다. 영상을 찍고, 게임을 만들고, 노래합니다.</span><span lang="en">I am SONG KAYEONG. I shoot films, build games and sing.</span></p>
+  </div>
+  <div class="panel intro" data-wall="back">
+    <p class="huge"><span lang="ko">단편 영상과 게임 모두 기획부터 마무리까지 혼자 만들었습니다. 노래하고 녹음하고 믹싱하며, 한국 콘텐츠 트렌드 글을 한국어와 영어로 씁니다.</span><span lang="en">I made both the short film and the game solo, from concept to completion. I sing, record and mix, and I write about Korean content trends in Korean and English.</span></p>
+    <span class="slab"><img src="./assets/film-4-DA_7UKJe.webp" alt="" loading="lazy" width="1280" height="960"></span>
+  </div>
+  <div class="panel text" data-wall="right">
+    <dl>
+      <div><dt><span lang="ko">전공</span><span lang="en">Major</span></dt><dd><span lang="ko">고려대학교 세종캠퍼스 문화콘텐츠전공 (2022학번)</span><span lang="en">Culture Contents, Korea University Sejong Campus (entered 2022)</span></dd></div>
+      <div><dt><span lang="ko">하고 싶은 일</span><span lang="en">Looking for</span></dt><dd><span lang="ko">콘텐츠 기획, A&amp;R, 1인 크리에이터</span><span lang="en">Content planning, A&amp;R, independent creator</span></dd></div>
+      <div><dt><span lang="ko">자격증</span><span lang="en">Certifications</span></dt><dd><span lang="ko">한국사능력검정시험 1급<br>AWS AI Practitioner</span><span lang="en">Korean History Proficiency Test, Level 1<br>AWS AI Practitioner</span></dd></div>
+      <div><dt><span lang="ko">이 사이트</span><span lang="en">This site</span></dt><dd><span lang="ko">이 사이트도 Claude Code로 만들었습니다.</span><span lang="en">This site was also made with Claude Code.</span></dd></div>
+    </dl>
+  </div>
+  <div class="panel leave" data-wall="front">
+    <a class="next archive" href="#/archive"><small><span lang="ko">다음 방</span><span lang="en">Next room</span></small><b><span lang="ko">글</span><span lang="en">Writing</span></b><svg class="ic"><use href="#arrow"/></svg></a>
+    <a class="exit" href="#/"><svg class="ic back"><use href="#arrow"/></svg><span lang="ko">복도로 나가기</span><span lang="en">Back to the corridor</span></a>
+  </div>
+</section>
+
+<!-- 05 글 -->
+<section class="room archive" id="archive" aria-labelledby="archive-t" hidden>
+  <div class="panel title" data-wall="sign">
+    <h2 id="archive-t" tabindex="-1">K-Content Insight</h2>
+    <p class="lead"><span lang="ko">한국 콘텐츠 트렌드와 KOCCA 보고서를 읽고 정리합니다.</span><span lang="en">Notes on Korean content trends and KOCCA reports.</span></p>
+  </div>
+  <div class="panel drawers" data-wall="back">
+    <h3>Medium</h3>
+    <ul class="posts">
+      <li><a href="https://medium.com/@kayeongsong/monthly-kocca-report-9-how-did-king-of-mask-singer-last-seven-seasons-in-the-uk-8a3fd5d0dab8" target="_blank" rel="noopener"><b>How Did King of Mask Singer Last Seven Seasons in the UK?</b><time datetime="2026-12-14">2026. 12. 14</time></a></li>
+      <li><a href="https://medium.com/@kayeongsong/monthly-kocca-report-8-90-of-uk-viewers-pick-subtitles-so-why-is-ai-dubbing-taking-off-f1c515f147a5" target="_blank" rel="noopener"><b>90% of UK Viewers Pick Subtitles. So Why Is AI Dubbing Taking Off?</b><time datetime="2026-11-16">2026. 11. 16</time></a></li>
+      <li><a href="https://medium.com/@kayeongsong/monthly-kocca-report-1-2026-k-content-mega-trends-the-global-fandom-business-65f2c5b940cc" target="_blank" rel="noopener"><b>2026 K-Content Mega Trends &amp; The Global Fandom Business</b><time datetime="2026-04-07">2026. 04. 07</time></a></li>
+      <li><a href="https://medium.com/@kayeongsong/somi-closer-ai-mv-analysis-0420f414deee" target="_blank" rel="noopener"><b>How K-Pop Consumes Generative AI as an &ldquo;Aesthetic&rdquo;</b><time datetime="2026-03-16">2026. 03. 16</time></a></li>
+    </ul>
+    <p class="acts"><a class="btn line" href="https://medium.com/@kayeongsong" target="_blank" rel="noopener"><span lang="ko">영문 글 전체 보기</span><span lang="en">All posts on Medium</span></a></p>
+  </div>
+  <div class="panel" data-wall="right">
+    <div class="cards">
+      <a class="card kocca" href="https://blog.naver.com/ggayong03" target="_blank" rel="noopener"><b><span lang="ko">네이버 블로그</span><span lang="en">Naver Blog</span></b><span><span lang="ko">K-Content Insight를 한국어로 씁니다.</span><span lang="en">The same series in Korean.</span></span></a>
+      <a class="card trend" href="https://www.instagram.com/trend.ping.kr/" target="_blank" rel="noopener"><b>trend.ping.kr</b><span><span lang="ko">인스타그램 트렌드 카드뉴스 계정입니다.</span><span lang="en">Trend carousel posts on Instagram.</span></span></a>
+    </div>
+    <p class="later"><span lang="ko">AI 영상과 브런치스토리 글은 정리하는 중입니다.</span><span lang="en">AI videos and Brunch Story posts are still being organized.</span></p>
+  </div>
+  <div class="panel leave" data-wall="front">
+    <a class="next contact" href="#/contact"><small><span lang="ko">다음 방</span><span lang="en">Next room</span></small><b><span lang="ko">연락처</span><span lang="en">Contact</span></b><svg class="ic"><use href="#arrow"/></svg></a>
+    <a class="exit" href="#/"><svg class="ic back"><use href="#arrow"/></svg><span lang="ko">복도로 나가기</span><span lang="en">Back to the corridor</span></a>
+  </div>
+</section>
+
+<!-- 06 연락처 -->
+<section class="room contact" id="contact" aria-labelledby="contact-t" hidden>
+  <div class="panel title" data-wall="sign">
+    <h2 id="contact-t" tabindex="-1"><span lang="ko">연락처</span><span lang="en">Contact</span></h2>
+    <p class="lead"><span lang="ko">작업 제안과 채용 연락 모두 메일로 받습니다.</span><span lang="en">For work or hiring inquiries, please email me.</span></p>
+  </div>
+  <div class="panel post" data-wall="back">
+    <p class="mail"><a href="mailto:kayeong030602@gmail.com">kayeong030602<wbr>@gmail.com</a></p>
+    <ul class="ways">
+      <li><a href="https://www.instagram.com/6rkdud2/" target="_blank" rel="noopener"><b>Instagram</b><span>6rkdud2</span></a></li>
+      <li><a href="https://www.instagram.com/trend.ping.kr/" target="_blank" rel="noopener"><b>Instagram</b><span>trend.ping.kr (<span lang="ko">트렌드 카드뉴스</span><span lang="en">trend carousel posts</span>)</span></a></li>
+      <li><a href="https://www.youtube.com/@6rkdud2" target="_blank" rel="noopener"><b>YouTube</b><span>KAYEONG</span></a></li>
+      <li><a href="https://www.youtube.com/@soobaxxi" target="_blank" rel="noopener"><b>YouTube</b><span>soobaxxi (<span lang="ko">작품 영상</span><span lang="en">films and game videos</span>)</span></a></li>
+      <li><a href="https://star.tvcf.co.kr/KAYE2578DNTUE" target="_blank" rel="noopener"><b>TVCF</b><span><span lang="ko">송가영</span><span lang="en">SONG KAYEONG</span></span></a></li>
+      <li><a href="https://blog.naver.com/ggayong03" target="_blank" rel="noopener"><b><span lang="ko">네이버 블로그</span><span lang="en">Naver Blog</span></b><span>ggayong03</span></a></li>
+      <li><a href="https://medium.com/@kayeongsong" target="_blank" rel="noopener"><b>Medium</b><span>@kayeongsong</span></a></li>
+    </ul>
+  </div>
+  <div class="panel leave" data-wall="front">
+    <a class="exit" href="#/"><svg class="ic back"><use href="#arrow"/></svg><span lang="ko">복도로 나가기</span><span lang="en">Back to the corridor</span></a>
+  </div>
+</section>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="flash" id="flash" aria-hidden="true"></div>
+</body>
+</html>
